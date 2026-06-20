@@ -1,0 +1,54 @@
+/* Background enhancement */
+body {
+  background: linear-gradient(to right, #f0f4f8, #e4ecf3);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Product card styling */
+.product-link {
+  text-decoration: none;
+  color: #333;
+  transition: color 0.3s, text-decoration 0.3s;
+}
+
+.product-link:hover {
+  color: #007bff;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Button styling */
+.add-product-button {
+  padding: 0.5rem 1.2rem;
+  background-color: #17a2b8;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+  transition: background-color 0.2s ease-in-out, transform 0.2s;
+}
+
+.add-product-button:hover {
+  background-color: #117a8b;
+  transform: translateY(-1px);
+}
+
+/* Product card hover animation */
+.product-card {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 1rem;
+  background-color: #ffffffcc;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 250px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}

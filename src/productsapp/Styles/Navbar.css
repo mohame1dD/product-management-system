@@ -1,0 +1,70 @@
+.navbar {
+  background-color: #343a40;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  font-size: 1.2rem;
+}
+
+.navbar a {
+  color: white;
+  margin: 0 0.5rem;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #0dcaf0;
+  text-decoration: none;
+}
+
+.navbar .auth-links {
+  display: flex;
+  align-items: center;
+}
+
+.navbar button {
+  margin-left: 1rem;
+  background-color: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 0.3rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.navbar button:hover {
+  background-color: #0dcaf0;
+  color: black;
+  border-color: #0dcaf0;
+}
+
+.welcome-msg {
+  margin-right: 1rem;
+  color: lightgreen;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.role-badge {
+  font-size: 0.75rem;
+  padding: 2px 8px;
+  border-radius: 12px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.role-badge.admin {
+  background-color: crimson;
+  color: white;
+}
+
+.role-badge.user {
+  background-color: dodgerblue;
+  color: white;
+}
+
